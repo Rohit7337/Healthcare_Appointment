@@ -1,0 +1,67 @@
+/* App.css */
+html, body, #root {
+  height: 100%;
+}
+
+
+/* General Layout */
+body {
+  background-color: #f9fafb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.6rem;
+}
+
+/* Button Styling */
+.btn-book {
+  background-color: #0d6efd;
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-book:hover {
+  background-color: #0b5ed7;
+  color: #fff;
+}
+
+.btn:disabled {
+  background-color: #ccc !important;
+  color: #666 !important;
+  cursor: not-allowed;
+}
+
+/* Card Styling */
+.card {
+  border-radius: 12px;
+  border: none;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+
+/* Image */
+.img-fluid {
+  object-fit: cover;
+  height: 100%;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+/* Center Confirmation Page */
+.vh-100 {
+  min-height: 100vh;
+}

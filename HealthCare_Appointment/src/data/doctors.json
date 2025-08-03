@@ -1,0 +1,21 @@
+[
+    {
+      "id": 1,
+      "name": "Dr. Ananya Mehta",
+      "specialization": "Cardiologist",
+      "profileImage": "/assets/doctor1.jpg",
+      "available": true,
+      "details": "Dr. Mehta has 12 years of experience in cardiac care.",
+      "availability": ["2025-08-03T10:00", "2025-08-03T14:30"]
+    },
+    {
+      "id": 2,
+      "name": "Dr. Rajiv Sharma",
+      "specialization": "Dermatologist",
+      "profileImage": "/assets/doctor2.jpg",
+      "available": false,
+      "details": "Specializes in skin and hair disorders.",
+      "availability": []
+    }
+  ]
+  
